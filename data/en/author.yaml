@@ -1,0 +1,15 @@
+# some information about you
+name: "Manny Lazalde"
+nickname: "Manny"
+# greeting message before your name. it will default to "Hi! I am" if not provided
+greeting: "Hi, I am"
+image: "images/site/Manny.png"
+# give your some contact information. they will be used in the footer
+contactInfo:
+  email: "mannylazalde@gmail.com"
+  github: mannylazalde
+  linkedin: mannylazalde
+
+# some summary about what you do
+summary:
+  - "I am a software engineer at General Motors. I love running marathons."

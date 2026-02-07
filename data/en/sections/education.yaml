@@ -1,0 +1,33 @@
+# section information
+section:
+  name: Education
+  id: education
+  template: sections/education.html # Use "sections/education-alt.html for alternate template.
+  enable: true
+  weight: 4
+  showOnNavbar: true
+  # Can optionally hide the title in sections
+  # hideTitle: true
+
+degrees:
+- name: Masters of Science in Mechanical Engineering
+  icon: fa-graduation-cap
+  timeframe: May 2021
+  institution:
+    name: Carnegie Mellon University
+    logo: /images/site/Companies/CMU.jpg
+  customSections: #(optional)
+    - name: Relevant Courses
+      content: Optimization, Statistics, Machine Learning, Project Management
+- name: Bachelor of Science in Mechanical Engineering with Minor in Electrical Engineering and Computer Science
+  icon: fa-graduation-cap
+  timeframe: December 2019
+  institution:
+    name: University of California, Berkeley
+    logo: /images/site/Companies/Cal.jpg
+  publications: #(optional)
+  - title: Algorithmic-driven design of shark denticle bioinspired structures for superior aerodynamic properties. J Ott, M Lazalde, GX Gu, Bioinspiration and Biomimetics (2019)
+    url: "https://gu.berkeley.edu/wp-content/uploads/2020/02/Ott_2020_Bioinspir._Biomim._15_026001.pdf"
+  customSections: #(optional)
+    - name: Relevant Courses
+      content: Robotics, Control Systems, Mechatronic Design 

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 650" fill="none" stroke="#d77a4f" stroke-opacity=".47" stroke-width="1">
+  <defs><path id="line" d="M20 690C16 473 167 605 222 464S353 375 477 337 472 60 723 96Q810 110 910 15"/></defs>
+  <use href="#line" transform="translate(0 -70)"/>
+  <use href="#line" transform="translate(8 -64)"/>
+  <use href="#line" transform="translate(16 -58)"/>
+  <use href="#line" transform="translate(24 -52)"/>
+  <use href="#line" transform="translate(32 -46)"/>
+  <use href="#line" transform="translate(40 -40)"/>
+  <use href="#line" transform="translate(48 -34)"/>
+  <use href="#line" transform="translate(56 -28)"/>
+  <use href="#line" transform="translate(64 -22)"/>
+  <use href="#line" transform="translate(72 -16)"/>
+  <use href="#line" transform="translate(80 -10)"/>
+  <use href="#line" transform="translate(88 -4)"/>
+  <use href="#line" transform="translate(96 2)"/>
+  <use href="#line" transform="translate(104 8)"/>
+  <use href="#line" transform="translate(112 14)"/>
+  <use href="#line" transform="translate(120 20)"/>
+  <use href="#line" transform="translate(128 26)"/>
+  <use href="#line" transform="translate(136 32)"/>
+  <use href="#line" transform="translate(144 38)"/>
+  <use href="#line" transform="translate(152 44)"/>
+  <use href="#line" transform="translate(160 50)"/>
+  <use href="#line" transform="translate(168 56)"/>
+  <use href="#line" transform="translate(176 62)"/>
+  <use href="#line" transform="translate(184 68)"/>
+  <use href="#line" transform="translate(192 74)"/>
+  <use href="#line" transform="translate(200 80)"/>
+  <use href="#line" transform="translate(208 86)"/>
+</svg>

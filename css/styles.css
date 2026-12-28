@@ -53,7 +53,18 @@ summary { list-style: none; width: fit-content; font-size: 15px }
 summary::-webkit-details-marker { display: none }
 summary::before { content: "+"; color: var(--rust); margin-right: 10px; font-size: 20px }
 details[open] > summary::before { content: "−" }
-.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 42px 2.6% }
+.grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 42px 2.6% }
+.grid article { min-width: 0 }
+.grid h3, .grid strong { text-wrap: balance }
+@supports (grid-template-rows: subgrid) {
+  #internships article, #Projects > .grid article, #running article {
+    display: grid;
+    grid-row: span 4;
+    grid-template-rows: subgrid;
+    row-gap: 0;
+  }
+  .grid article > a:last-child { justify-self: start }
+}
 .preview, iframe { display: block; width: 100%; margin-bottom: 22px; aspect-ratio: 1.55; border-radius: 14px; overflow: hidden; background: white }
 .preview img { height: 100%; object-fit: contain; transition: transform .3s }
 .preview:hover img { transform: scale(1.04) }
@@ -71,6 +82,7 @@ details[open] > summary::before { content: "−" }
 .running-heading a { font-size: 15px }
 #running .job { flex-direction: column; align-items: flex-start; gap: 2px }
 #running .job small { order: -1 }
+#running .grid { grid-template-columns: repeat(2, minmax(0, 1fr)) }
 @media (min-width: 1100px) {
   #running .grid { grid-template-columns: repeat(4, minmax(0, 1fr)) }
   #running h3 { font-size: clamp(21px, 1.7vw, 24px) }
@@ -86,7 +98,7 @@ dd { margin: 4px 0 0; font: 26px Georgia, serif }
 footer { padding-block: 36px; font-size: 15px; flex-wrap: wrap; gap: 14px }
 @media (max-width: 900px) {
   .wrap { width: 90% }
-  .grid { grid-template-columns: repeat(2, 1fr) }
+  .archive .grid, #internships .grid { grid-template-columns: repeat(2, minmax(0, 1fr)) }
   .split { grid-template-columns: 1fr }
   .bar { font-size: 14px }
 }
@@ -96,7 +108,7 @@ footer { padding-block: 36px; font-size: 15px; flex-wrap: wrap; gap: 14px }
   button { margin-left: 12px }
   nav { order: 4; width: 100%; padding: 14px 0 24px; flex-wrap: wrap; gap: 14px }
   nav[hidden] { display: none }
-  .hero, .grid { grid-template-columns: 1fr; gap: 40px }
+  .hero, .grid, .archive .grid, #internships .grid, #running .grid { grid-template-columns: minmax(0, 1fr); gap: 40px }
   .hero { max-width: 520px }
   h1 { font-size: min(13.3vw, 78px); margin: 12px 0 }
   .role { font-size: clamp(16px, 5vw, 23px) }
